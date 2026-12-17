@@ -16,12 +16,12 @@ I build focused software across **native Apple platforms (iOS & macOS)**, **web 
 
 ### Start Here
 
-| Project | What it does | Stack | Visibility |
+| Project | What it does | Stack | Access |
 | :--- | :--- | :--- | :--- |
-| **[Semestria](https://semestria.at)** | Automated university course registration & study planning platform for students in Austria ([`@semestria-at`](https://github.com/semestria-at)). | `Swift` `TypeScript` `iOS / macOS` `Web` | Production *(private)* |
-| **[SaySo (`sayso-ios`)](https://github.com/zaintths/sayso-ios)** | Voice-to-prompt workflow pairing an iPhone client with a local PC refiner over Tailscale for Claude, Codex & Gemini CLIs. | `Swift` `Python` `Tailscale` `CLI` | [Public repo](https://github.com/zaintths/sayso-ios) |
+| **[Semestria](https://semestria.at)** | Automated university course registration & study planning platform for students in Austria ([`@semestria-at`](https://github.com/semestria-at)). | `Swift` `TypeScript` `iOS / macOS` `Web` | [Walkthrough](https://github.com/semestria-at/semestria-lpis-bot) *(private core)* |
+| **[SaySo](https://github.com/zaintths/sayso-ios)** | Voice-to-prompt workflow pairing an iPhone client with a local PC refiner over Tailscale for Claude, Codex & Gemini CLIs. | `Swift` `Python` `Tailscale` `CLI` | [Public repo](https://github.com/zaintths/sayso-ios) |
 
-> **Open vs. private work:** Semestria's production apps and internal pipelines live in private repositories; the contribution graph reflects that activity, while standalone tools and experiments are shared publicly here.
+> **Open vs. private work:** Semestria's production apps and internal pipelines live in private repositories; the contribution graph reflects that activity, while standalone tools and documentation are shared publicly here.
 
 ---
 
