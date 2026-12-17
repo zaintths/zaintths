@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Zain (@zaintths) — Founder &amp; Product Builder</title>
+  <desc id="desc">Editorial light-mode header for Zain, Founder of Semestria and engineering student at TU Wien, building native Apple apps, web products, and AI developer tools.</desc>
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(780 32) rotate(135) scale(360 190)">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.09"/>
+      <stop offset="60%" stop-color="#0ea5e9" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="60%" stop-color="#0969da" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#d0d7de" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="899" height="209" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect x="0" y="0" width="900" height="210" fill="url(#bg-light)"/>
+    <rect x="0" y="0" width="900" height="210" fill="url(#grid-light)"/>
+    <rect x="0" y="0" width="900" height="210" fill="url(#glow-light)"/>
+    <rect x="36" y="0" width="180" height="2.5" rx="1.25" fill="url(#accent-line-light)"/>
+
+    <g transform="translate(612, 24)">
+      <rect x="0" y="0" width="254" height="162" rx="10" fill="#ffffff" fill-opacity="0.9" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="18" cy="17" r="3" fill="#d0d7de"/>
+      <circle cx="29" cy="17" r="3" fill="#d0d7de"/>
+      <circle cx="40" cy="17" r="3" fill="#d0d7de"/>
+      <text x="238" y="20.5" text-anchor="end" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="0.9">FOCUS.SYS</text>
+      <line x1="0" y1="32" x2="254" y2="32" stroke="#e5e7eb" stroke-width="1"/>
+
+      <g transform="translate(18, 48)">
+        <circle cx="38" cy="48" r="31" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 3"/>
+        <circle cx="38" cy="48" r="20" stroke="#0969da" stroke-width="1.25" stroke-opacity="0.8"/>
+        <path d="M 38 11 L 38 85 M 1 48 L 75 48" stroke="#d0d7de" stroke-width="0.9"/>
+        <circle cx="38" cy="48" r="3.5" fill="#0969da"/>
+        <circle cx="58" cy="48" r="2.25" fill="#0969da" fill-opacity="0.65"/>
+
+        <text x="90" y="20" fill="#0969da" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2">BUILDING</text>
+        <text x="90" y="40" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Apple Platforms</text>
+        <text x="90" y="59" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Web &amp; Automation</text>
+        <text x="90" y="78" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">AI Dev Tooling</text>
+      </g>
+    </g>
+
+    <g transform="translate(36, 36)">
+      <circle cx="5" cy="5.5" r="3.25" fill="#1a7f37"/>
+      <text x="17" y="9" fill="#0969da" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.8">FOUNDER · PRODUCT BUILDER · TU WIEN</text>
+
+      <text x="0" y="58" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1">Zain</text>
+      <text x="98" y="56" fill="#57606a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="400">@zaintths</text>
+
+      <text x="0" y="92" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Building Semestria, native Apple apps &amp; local-first AI developer tools.</text>
+
+      <g transform="translate(0, 114)">
+        <rect x="0" y="0" width="90" height="26" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+        <text x="45" y="16.5" text-anchor="middle" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">Semestria</text>
+
+        <rect x="99" y="0" width="64" height="26" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+        <text x="131" y="16.5" text-anchor="middle" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">SaySo</text>
+
+        <rect x="172" y="0" width="120" height="26" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+        <text x="232" y="16.5" text-anchor="middle" fill="#57606a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">Swift / SwiftUI</text>
+
+        <rect x="301" y="0" width="70" height="26" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+        <text x="336" y="16.5" text-anchor="middle" fill="#57606a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">Python</text>
+
+        <rect x="380" y="0" width="96" height="26" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+        <text x="428" y="16.5" text-anchor="middle" fill="#57606a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">TypeScript</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="209" rx="12" stroke="#d0d7de" stroke-width="1"/>
+</svg>
