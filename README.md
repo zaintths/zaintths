@@ -12,7 +12,7 @@ Building native iOS/macOS apps, web software, and practical AI tools.
 | **Semestria** | Automated university course registration & study planner for students in Austria ([`@semestria-at`](https://github.com/semestria-at)). | `Swift` `TypeScript` `iOS / macOS` | [semestria.at](https://semestria.at) · [Walkthrough](https://github.com/semestria-at/semestria-lpis-bot) |
 | **SaySo** | Voice-to-prompt workflow with an iPhone app and a local PC refiner over Tailscale for Claude, Codex & Gemini CLIs. | `Swift` `Python` `Tailscale` | [sayso-ios](https://github.com/zaintths/sayso-ios) |
 
-Most of Semestria's production code is in private repositories. Public tools and docs live here.
+> **Open vs. private work:** Semestria's production apps and internal pipelines live in private repositories; the contribution graph reflects that activity, while standalone tools and documentation are shared publicly here.
 
 ---
 
@@ -26,4 +26,4 @@ Most of Semestria's production code is in private repositories. Public tools and
 
 #### Contact
 
-[semestria.at](https://semestria.at) · [@semestria-at](https://github.com/semestria-at) · [zaintaahs@gmail.com](mailto:zaintaahs@gmail.com)
+[semestria.at](https://semestria.at) · [@semestria-at](https://github.com/semestria-at) · [dev@semestria.at](mailto:dev@semestria.at)
